@@ -7,6 +7,10 @@ The chat bot is deployed on several public channels, and works fine, but the way
 
 ![Screenshot](https://i.imgur.com/ir27Hd6.gif)
 
+This prettifies messages of `FromIRC` by moving the nickname to where it belongs, properly grouping the messages, and even adding randomly generated avatars.
+
+@-completion does **not** work, but you can click IRC nicknames to insert them into the message field.
+
 
 # HexChat
 
