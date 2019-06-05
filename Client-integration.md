@@ -33,3 +33,17 @@ This modifies only Quassel core (or monolithic), so if you have a separate clien
 ## [Patch for Konversation](https://gist.github.com/5c15d5bbde635196a66e340279423082#file-konversation-patch)
 
 This replaces messages `<FromGitter> <nickname> message` to `<@nickname> message`. Tab completion does not work.
+
+# irssi
+
+## [Plugin for irssi](https://scripts.irssi.org/scripts/trigger.pl)
+
+`/trigger add -rawin -regexp '(FromGitter)(.*).<(.*)>.\ (.*)' -replace '$3$2$4'`
+
+This replaces messages `FromGitter | <nickname> message` to `nickname | message`
+
+long messages are split and second part have `FromGitter| message`
+
+Tab completion work
+
+It sometimes put message on status window, don't know why
