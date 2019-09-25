@@ -47,3 +47,12 @@ long messages are split and second part have `FromGitter| message`
 Tab completion work
 
 It sometimes put message on status window, don't know why
+
+# weechat 
+
+## gateway_rename.scm
+
+Install script: `/script install gateway_rename.scm`
+
+Edit script configuration `plugins.var.guile.gateway_rename.gateways`, append ` (freenode * FromGitter
+.<NICK>.)`
