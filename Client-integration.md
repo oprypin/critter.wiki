@@ -21,7 +21,7 @@ Usage: `/addbot FromGitter @ <>`
 
 # Quassel
 
-## [Patch for Quassel core](https://gist.github.com/5c15d5bbde635196a66e340279423082#file-quassel-core-patch)
+## [Patch for Quassel core](https://github.com/oprypin/quassel/commit/fromgitter.diff)
 
 This replaces messages `FromGitter | <nickname> message` to `@nickname | message` and also adds fake nicknames to the buffer so that tab completion can work (note that starting nicks with `@` is completely optional).
 
