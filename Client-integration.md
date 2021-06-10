@@ -51,5 +51,5 @@ It sometimes put message on status window, don't know why
 # weechat 
 
 ```
-/trigger addreplace relaybot modifier weechat_print "${tg_tag_nick} == FromGitter" "/.*<([^>]+)> (.*)/^${re:1}\t${re:2}/"
+/trigger addreplace relaybot modifier irc_in2_privmsg "${nick} == FromGitter" "/:([^!]+)!(.+):<([^>]+)> / :^${re:3}!${re:2}:/"
 ```
